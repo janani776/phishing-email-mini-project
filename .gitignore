@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+backend/venv/
+frontend/node_modules/
+
+# ML files (optional, if too large)
+*.pkl
